@@ -26,21 +26,21 @@ Research project title or other title: Write the project name or alternatively a
 
 **Type of research:** Select from the list.
 
-Summary: Write a short summary of the activity.
+**Summary:** Write a short summary of the activity.
 
-Topics: select all the topics that applies.
+**Topics:** select all the topics that applies.
 
-Group stay dates: The date the first person in the group arroved and the date the last person in the group departed. Alternatively, if the group arrived and then went into the field and later came back, write the dates they were at the research station only in two different date entries.
+**Group stay dates:** The date the first person in the group arroved and the date the last person in the group departed. Alternatively, if the group arrived and then went into the field and later came back, write the dates they were at the research station only in two different date entries.
 
-People
+##People
 
-First name/Last name: Register the name of the person, typically this is the researcher of staff/logistics operations.
+**First name/Last name:** Register the name of the person, typically this is the researcher of staff/logistics operations.
 
-Organisation: List the person's organisation.
+**Organisation:** List the person's organisation.
 
-Country: List the person's country.
+**Country:** List the person's country.
 
-Choose all application roles: choose all the roles that apply for the person.
+**Choose all application roles:** choose all the roles that apply for the person.
 
 Days at the research station: Register the arrival and departure date of the person. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date.
 
