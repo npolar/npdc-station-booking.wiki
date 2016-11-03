@@ -96,5 +96,7 @@ show who added the entry in case you need to contact them if something is wrong 
 
 ##Contact
 Siri Uldal, Environmental Data Section, siri.uldal-at-npolar.no (technical issues)
+<a href="mailto:siri.uldal@npolar.no"
+    onmouseover="this.href=this.href.replace(/x/g,'');">Siri Uldal</a>
 
 Or Christina A. Pedersen, Research Department, christina.pedersen-at-npolar.no (content issues)
