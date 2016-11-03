@@ -8,7 +8,7 @@ Resources:
 [Language](https://github.com/npolar/npdc-station-booking/wiki/helpfile#language)<br />
 [Get started](https://github.com/npolar/npdc-station-booking/wiki/helpfile#get-started)<br />
 
-[Tabs:](https://github.com/npolar/npdc-station-booking/wiki/helpfile#tabs) <br />
+[Tabs:](https://github.com/npolar/npdc-station-booking/wiki/helpfile#tabs)
 - [Core](https://github.com/npolar/npdc-station-booking/wiki/helpfile#core) <br />
 - [People](https://github.com/npolar/npdc-station-booking/wiki/helpfile#people) <br />
 - [Groups](https://github.com/npolar/npdc-station-booking/wiki/helpfile#groups) <br />
