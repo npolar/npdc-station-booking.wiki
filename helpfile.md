@@ -7,8 +7,13 @@ OLA will be responsible for completing the fields for Troll, while the informati
 #Login
 To enter a new entry in the database or to edit a draft entry, start by logging in to [[
 [Norwegian Polar Institute Station Database](https://data.npolar.no/station-booking){:target="_blank"}]]
-[Link](https://example.org/ "title" target="_blank")
-<a href="https://example.org/" rel="nofollow" title="title&quot; target=&quot;_blank">Link</a>
+
+down vote
+	
+
+For ghost markdown use:
+
+[Google](https://google.com" target="_blank)
 . Use the "user menu" button located in the upper right corner (se picture below).
 
 [[https://github.com/npolar/npdc-station-booking/blob/master/docs/login_detail.png]]
