@@ -1,5 +1,5 @@
 #Login
-To enter a new entry in the database or to edit a draft entry, start by logging in to [[<a href="https://data.npolar.no/station-booking" target="_blank">Station statistics</a>]]. Use the "user menu" button located in the upper right corner (se picture below).
+To enter a new entry in the database or to edit a draft entry, start by logging in to [[<a href="https://data.npolar.no/station-booking" target="_blank">Station booking statistics</a>]]. Use the "user menu" button located in the upper right corner (se picture below).
 [[https://github.com/npolar/npdc-station-booking/blob/master/docs/login_detail.png]]
 
 If you do not have a data.npolar.no account, choose the "user menu" icon, write your e-mail address and choose the "email code"-button. You should then receive a one-time password and a link to update your password by email. If you know your login name but have forgotten your password,
@@ -13,7 +13,7 @@ We are trying to keep the database in English, but if you want Norwegian texts, 
 [[https://github.com/npolar/npdc-station-booking/blob/master/docs/language_detail.png]]
 
 #Get started
-Go to the homepage, https://data.npolar.no/station-booking. To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
+Go to the homepage, [[<a href="https://data.npolar.no/station-booking" target="_blank">Station booking statistics</a>]]. To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
 
 [[https://github.com/npolar/npdc-station-booking/blob/master/docs/new_detail.png]]
 
