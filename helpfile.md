@@ -10,10 +10,16 @@ If you do not see any green buttons to the right at all when you should be logge
 #Language
 We are trying to keep the database in English, but if you want Norwegian texts, you can use "Usermenu" and select "English" at the bottom of the menu. Then you will be able to switch to Norwegian texts.
 
+[[https://github.com/npolar/npdc-station-booking/blob/master/docs/language_detail.png]]
+
 #Get started
-Go to the homepage, https://data.npolar.no/station-booking. To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below) XXXXXX.
+Go to the homepage, https://data.npolar.no/station-booking. To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
+
+[[https://github.com/npolar/npdc-station-booking/blob/master/docs/new_detail.png]]
 
 To edit an existing record not yet submitted, select the entry and open the listing for this entry. Choose "Edit”, the green button in the right corner with a pencil-icon. When you are on the edit page, you can save your data by using the green "Save" button to the right with a disk symbol.
+
+[[https://github.com/npolar/npdc-station-booking/blob/master/docs/save_detail.png]]
 
 You can switch between tabs as you wish without saving, but you should save from time to time not to loose data. After you have saved the information, the first tab page will appear again.
 
