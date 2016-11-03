@@ -1,5 +1,11 @@
+#Background
+The Norwegian Polar Institute Station Database is a tool for keeping track of NPI’s visits to the two permanent research stations: Troll Research Station in Dronning Maud Land, and Sverdrup Research Station in Ny-Ålesund, Svalbard. The database will be the basis when reporting to our owners, Office of the Auditor General in Norway (Riksrevisjonen) and other asking about our activities.
+
+OLA will be responsible for completing the fields for Troll, while the information for Sverdrup will be harvested from the Research In Svalbard (RiS database). All fields in the database should be completed as long as they are relevant for the activity. The databases will be for internal use, but part of the content (not person related) may be used, together with the Expedition database, for visualizing NPI activities. 
+
+
 #Login
-To enter a new entry in the database or to edit a draft entry, start by logging in to [[<a href="https://data.npolar.no/station-booking" target="_blank">Station booking statistics</a>]]. Use the "user menu" button located in the upper right corner (se picture below).
+To enter a new entry in the database or to edit a draft entry, start by logging in to [[<a href="https://data.npolar.no/station-booking" target="_blank">Norwegian Polar Institute Station Database</a>]]. Use the "user menu" button located in the upper right corner (se picture below).
 [[https://github.com/npolar/npdc-station-booking/blob/master/docs/login_detail.png]]
 
 If you do not have a data.npolar.no account, choose the "user menu" icon, write your e-mail address and choose the "email code"-button. You should then receive a one-time password and a link to update your password by email. If you know your login name but have forgotten your password,
@@ -29,9 +35,11 @@ On the last tab, "Edits", when you set "draft (not visible to Internet users)" t
 #Tabs
 
 ##Core
-**Research project title or other title:** Write the project name or alternatively a short title describing the activity f.ex. "VIP guests from the Ministry of Climate and Environment visiting spring 2016"
+**Research project title or other title:** Write the project name or alternatively a short title describing the activity f.ex. "VIP guests from the Ministry of Climate and Environment visiting"
 
-**Research station:** Choose between Troll, Norvegia og Sverdrup research station
+Please pay extra attention when making the title. Make a title that is understandable to everybody, and avoid abbreviations.  
+
+**Research station:** Choose between Troll, Norvegia og Sverdrup Research Station.
 
 **Type of research:** Select from the list.
 
@@ -42,23 +50,24 @@ On the last tab, "Edits", when you set "draft (not visible to Internet users)" t
 **Group stay dates:** The date the first person in the group arroved and the date the last person in the group departed. Alternatively, if the group arrived and then went into the field and later came back, write the dates they were at the research station only in two different date entries.
 
 ##People
+Choose between the PEOPLE tab or the GROUP tab.
 
 **First name/Last name:** Register the name of the person, typically this is the researcher of staff/logistics operations.
 
-**Organisation:** List the person's organisation.
+**Organisation:** List the person's organisation. Organizations also have autocomplete, so be careful when typing to choose the correct organization if it is available. Avoid abbreviations.
 
 **Country:** List the person's country.
 
 **Choose all application roles:** choose all the roles that apply for the person.
 
-**Days at the research station:** Register the arrival and departure date of the person. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date.
+**Days at the research station:** Register the arrival and departure date of the person. If the person leaves f.ex. on a field trip and returns later, it should be registered twice - first arrival and departure date and last arrival and departure date. Check "Support by research station but not staying at the station" if a person is not staying over night outdoors but receives food and logistics support from the research station. 
 
 ##Groups
-For non-scientists such as f.ex. VIP groups it is not necessary to be specific about the names. Then use the group tab instead of the people tab.
+Choose between the PEOPLE tab or the GROUPS tab. For non-scientists such as f.ex. VIP groups it is not necessary to be specific about the names, thus use the Groups tab. 
 
 **Number of persons:** The number of persons in the group, f.ex. 7.
 
-**Organisation:** Name their organisation. If you f.ex. have 3 persons from the Ministry of Climate and Environment and 4 from NPI, split the group in two and register the people fron the Ministry of Climate and Environment separately from the NPI staff.
+**Organisation:** Name their organisation. If you f.ex. have 3 persons from the Ministry of Climate and Environment and 4 from NPI, split the group in two and register the people from the Ministry of Climate and Environment separately from the NPI staff.
 
 **Country:** Similarly, register the organisation's country.
 
@@ -82,3 +91,7 @@ For non-scientists such as f.ex. VIP groups it is not necessary to be specific a
 show who added the entry in case you need to contact them if something is wrong f.ex.
 
 **Comment for major registration updates:** Here you should add big changes to an entry, f.ex. if you found out that more people than you first registered actually came and you had to alter the entry  and thus also the statistics afterwards.
+
+##Contact
+Siri Uldal, Environmental Data Section, siri.uldal-at-npolar.no (technical issues)
+Or Christina A. Pedersen, Research Department, christina.pedersen-at-npolar.no (content issues)
