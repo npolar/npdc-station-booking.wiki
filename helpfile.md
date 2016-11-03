@@ -1,5 +1,5 @@
 #Background
-The Norwegian Polar Institute Station Database is a tool for keeping track of NPI’s visits to the two permanent research stations: Troll Research Station in Dronning Maud Land, and Sverdrup Research Station in Ny-Ålesund, Svalbard. The database will be the basis when reporting to our owners, Office of the Auditor General in Norway (Riksrevisjonen) and other asking about our activities.
+The Norwegian Polar Institute Station Database is a tool for keeping track of NPI’s visits to the two permanent research stations: Troll Research Station in Dronning Maud Land, and Sverdrup Research Station in Ny-Ålesund, Svalbard. The database will be the basis when reporting to our owners, Office of the Auditor General in Norway (Riksrevisjonen) and others asking about our activities.
 
 OLA will be responsible for completing the fields for Troll, while the information for Sverdrup will be harvested from the Research In Svalbard (RiS database). All fields in the database should be completed as long as they are relevant for the activity. The databases will be for internal use, but part of the content (not person related) may be used, together with the Expedition database, for visualizing NPI activities. 
 
