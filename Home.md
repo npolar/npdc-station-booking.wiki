@@ -4,18 +4,17 @@ Resources:
 [[ npdc-station-booking helpfile | helpfile]]
 
 [Background](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Background)<br />
-[Login](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Login)<br />
-[Language](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Language)<br />
-[Get started](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Get_started)<br />
+[Login](https://github.com/npolar/npdc-station-booking/wiki/helpfile#login)<br />
+[Language](https://github.com/npolar/npdc-station-booking/wiki/helpfile#language)<br />
+[Get started](https://github.com/npolar/npdc-station-booking/wiki/helpfile#get_started)<br />
 
-[Tabs:](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Tabs) <br />
-- [Core](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Core) <br />
-- [People](https://github.com/npolar/npdc-station-booking/wiki/helpfile#People) <br />
-- [Groups](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Groups) <br />
-- [Links](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Links) <br />
-- [Edits](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Edits) <br />
+[Tabs:](https://github.com/npolar/npdc-station-booking/wiki/helpfile#tabs) <br />
+- [Core](https://github.com/npolar/npdc-station-booking/wiki/helpfile#core) <br />
+- [People](https://github.com/npolar/npdc-station-booking/wiki/helpfile#people) <br />
+- [Groups](https://github.com/npolar/npdc-station-booking/wiki/helpfile#groups) <br />
+- [Links](https://github.com/npolar/npdc-station-booking/wiki/helpfile#links) <br />
+- [Edits](https://github.com/npolar/npdc-station-booking/wiki/helpfile#edits) <br />
 - [Contact](https://github.com/npolar/npdc-station-booking/wiki/helpfile#contact)
 
-https://github.com/npolar/npdc-station-booking/wiki/helpfile#edits
 
 
