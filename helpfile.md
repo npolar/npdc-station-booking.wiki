@@ -95,6 +95,6 @@ show who added the entry in case you need to contact them if something is wrong 
 **Comment for major registration updates:** Here you should add big changes to an entry, f.ex. if you found out that more people than you first registered actually came and you had to alter the entry  and thus also the statistics afterwards.
 
 ##Contact
-<a href="mailto:siri.uldal@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Siri Uldal</a>Environmental Data Section
+<a href="mailto:siri.uldal@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Siri Uldal</a> Environmental Data Section (technical)
 
 <a href="mailto:christina.pedersen@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Christina A. Pedersen</a> Research Department (content issues)
