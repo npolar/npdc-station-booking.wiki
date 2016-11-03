@@ -6,7 +6,7 @@ Resources:
 [Background](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Background)<br />
 [Login](https://github.com/npolar/npdc-station-booking/wiki/helpfile#login)<br />
 [Language](https://github.com/npolar/npdc-station-booking/wiki/helpfile#language)<br />
-[Get started]("https://github.com/npolar/npdc-station-booking/wiki/helpfile#get started")<br />
+[Get started](https://github.com/npolar/npdc-station-booking/wiki/helpfile#get started)<br />
 
 [Tabs:](https://github.com/npolar/npdc-station-booking/wiki/helpfile#tabs) <br />
 - [Core](https://github.com/npolar/npdc-station-booking/wiki/helpfile#core) <br />
