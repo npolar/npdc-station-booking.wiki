@@ -16,4 +16,6 @@ Resources:
 - [Edits](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Edits) <br />
 - [Contact](https://github.com/npolar/npdc-station-booking/wiki/helpfile#contact)
 
+https://github.com/npolar/npdc-station-booking/wiki/helpfile#Edits
+
 
