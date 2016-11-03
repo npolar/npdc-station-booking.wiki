@@ -1,8 +1,5 @@
 Welcome to the npdc-station-booking wiki!
 
-Resources:
-[[ npdc-station-booking helpfile | helpfile]]
-
 [Background](https://github.com/npolar/npdc-station-booking/wiki/helpfile#Background)<br />
 [Login](https://github.com/npolar/npdc-station-booking/wiki/helpfile#login)<br />
 [Language](https://github.com/npolar/npdc-station-booking/wiki/helpfile#language)<br />
