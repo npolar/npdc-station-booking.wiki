@@ -8,7 +8,7 @@ OLA will be responsible for completing the fields for Troll, while the informati
 To enter a new entry in the database or to edit a draft entry, start by logging in to [[
 [Norwegian Polar Institute Station Database](https://data.npolar.no/station-booking){:target="_blank"}]]. Use the "user menu" button located in the upper right corner (se picture below).
 
-[[https://github.com/npolar/npdc-station-booking/blob/master/docs/login_detail.png]]
+[[https://github.com/npolar/npdc-station-booking/blob/master/docs/login_detail.png|alt="How to login"]]
 
 If you do not have a data.npolar.no account, choose the "user menu" icon, write your e-mail address and choose the "email code"-button. You should then receive a one-time password and a link to update your password by email. If you know your login name but have forgotten your password,
 you can also use the button "email code". 
@@ -18,16 +18,16 @@ If you do not see any green buttons to the right at all when you should be logge
 #Language
 We are trying to keep the database in English, but if you want Norwegian texts, you can use "Usermenu" and select "English" at the bottom of the menu. Then you will be able to switch to Norwegian texts.
 
-[[https://github.com/npolar/npdc-station-booking/blob/master/docs/language_detail.png]]
+[[https://github.com/npolar/npdc-station-booking/blob/master/docs/language_detail.png|alt="Change language"]]
 
 #Get started
 Go to the homepage, [[<a href="https://data.npolar.no/station-booking" target="_blank">Station booking statistics</a>]]. To enter a new entry, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
 
-[[https://github.com/npolar/npdc-station-booking/blob/master/docs/new_detail.png]]
+[[https://github.com/npolar/npdc-station-booking/blob/master/docs/new_detail.png|alt="Use new button"]]
 
 To edit an existing record not yet submitted, select the entry and open the listing for this entry. Choose "Edit”, the green button in the right corner with a pencil-icon. When you are on the edit page, you can save your data by using the green "Save" button to the right with a disk symbol.
 
-[[https://github.com/npolar/npdc-station-booking/blob/master/docs/save_detail.png]]
+[[https://github.com/npolar/npdc-station-booking/blob/master/docs/save_detail.png|alt="Use save button"]]
 
 You can switch between tabs as you wish without saving, but you should save from time to time not to loose data. After you have saved the information, the first tab page will appear again.
 
